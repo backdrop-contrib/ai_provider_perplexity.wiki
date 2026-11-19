@@ -1,5 +1,3 @@
-## AI Provider Perplexity
-
 Connect Backdrop’s AI features to the Perplexity Agent API. The API can search the web as it answers questions. Use it for chat with live sources, tool calling, search embeddings, or structured decisions.
 
 ## Set up
